@@ -8,8 +8,7 @@
 
 **3. Play Subnautica :-) <br>**
 
-[Last Installer Build 12.01.2019](https://filehost.net/ff539b8c9335d89f)
-
+<a href="https://filehost.net/ff539b8c9335d89f~i?f137fa69461c212f97236de2b85af796" target="_blank" title="Download From FileHost.net">download NitroxInstaller-1.0.6950.42358.zip from FileHost.net</a>
 
 
 
